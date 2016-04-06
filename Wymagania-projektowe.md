@@ -1,6 +1,6 @@
 Wymagania projektowe
 
-1.1 
+1.1 Widok statystyk (opcja 1)
 formularz:
 * data początkowa, data końcowa z dokładknścią do jednego dnia
 * wybór waluty (lista). Mozna wybrać od 1-5 walut
@@ -11,15 +11,17 @@ widok:
  * kurs maksymalny
  * kurs średni
 		
-1.2 
+1.2 Widok statysty (opcja 2)
+
 formularz:
-* data jednostkowa z dokładknścią do jednego dnia
-* wybór waluty (lista). Mozna wybrać od 1-5 walut
+* data jednostkowa z dokładnością do jednego dnia
+* wybór waluty (lista). Można wybrać od 1-5 walut
 
 widok:
 * kurs z danego dnia
 
-1.3
+1.3 Wyszukiwanie dat wg wybranych kryteriów (wartość mniejsza, równa, większa)
+
 formularz:
 * szukana kwota kursu
 * waluta
@@ -34,7 +36,8 @@ widok:
 * lista dat kiedy dany kurs wystąpił (do 20 pozycji)
 * do 3 miesięcy wstecz
 
-1.4
+1.4 Wykres porównawczy
+
 formularz:
 * data początkowa
 * data końcowa z dokładnością do jednego dnia
