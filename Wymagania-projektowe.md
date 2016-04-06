@@ -2,20 +2,22 @@ Wymagania projektowe
 
 1.1 
 formularz:
-* 	- data początkowa, data końcowa z dokładknścią do jednego dnia
-* 	- wybór waluty (lista). Mozna wybrać od 1-5 walut
+* data początkowa, data końcowa z dokładknścią do jednego dnia
+* wybór waluty (lista). Mozna wybrać od 1-5 walut
+
 widok:
-	- wyświetla statystyki dla zadanego okresu czasu:
-		- kurs minimalny
-		- kurs maksymalny
-		- kurs średni
+* wyświetla statystyki dla zadanego okresu czasu:
+ * kurs minimalny
+ * kurs maksymalny
+ * kurs średni
 		
 1.2 
 formularz:
-	* - data jednostkowa z dokładknścią do jednego dnia
-* 	- wybór waluty (lista). Mozna wybrać od 1-5 walut
+* data jednostkowa z dokładknścią do jednego dnia
+* wybór waluty (lista). Mozna wybrać od 1-5 walut
+
 widok:
-	*  kurs z danego dnia
+* kurs z danego dnia
 
 1.3
 formularz:
