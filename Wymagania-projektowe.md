@@ -15,8 +15,7 @@ formularz:
 	* - data jednostkowa z dokładknścią do jednego dnia
 * 	- wybór waluty (lista). Mozna wybrać od 1-5 walut
 widok:
-	* - wyświetla statystyki dla zadanego okresu czasu:
-* 		- kurs z danego dnia
+	*  kurs z danego dnia
 
 1.3
 formularz:
