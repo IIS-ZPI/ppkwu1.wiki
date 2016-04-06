@@ -1,3 +1,4 @@
+----
 GetMultiCurrencyDateRange (List<string> CurrencyIds, DateTime? dateFrom, DateTime? dateTill)
 parametry:
 {
