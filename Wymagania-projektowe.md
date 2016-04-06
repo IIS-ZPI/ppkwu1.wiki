@@ -21,24 +21,29 @@ widok:
 
 1.3
 formularz:
-	* - szukana kwota kursu
-* 	- opcja szukania:
-* 		- kwota dokładna (z dokładnością do ZAKDŁDAMY ŻE DO 5 GROSZY - UWAGA PR!!)
-* 		- poniżej zadanej kwoty
-* 		-powyżej zadanej kwoty
-* 	- waluta wybrana z listy - tylko jedna
+* szukana kwota kursu
+* waluta
+
+* opcja szukania:
+ * kwota dokładna (z dokładnością do ZAKDŁDAMY ŻE DO 5 GROSZY - UWAGA PR!!)
+ * poniżej zadanej kwoty
+ * powyżej zadanej kwoty
+ * waluta wybrana z listy - tylko jedna
+
 widok:
-	* - lista dat kiedy dany kurs wystąpił - do 20 pozycji
-* 	- do 3 miesięcy wstecz
+* lista dat kiedy dany kurs wystąpił (do 20 pozycji)
+* do 3 miesięcy wstecz
 
 1.4
-formularz
-	* - data początkowa, data końcowa z dokładknścią do jednego dnia
-* 	- wybór waluty (lista). Mozna wybrać od 1-5 walut
+formularz:
+* data początkowa
+* data końcowa z dokładnością do jednego dnia
+* wybór waluty (lista wyboru). Można wybrać od 1-5 walut
+
 widok:
-	* - wykres zestawiający dane (NIE WIEM JAKI TYP WYKRESU)
-* 	- wszystkie waluty na jednym wykresie
-* 	- wykres typu kreska - jak w NBP
+* wykres zestawiający dane (NIE WIEM JAKI TYP WYKRESU)
+* wszystkie waluty na jednym wykresie
+* wykres typu kreska - jak w NBP
 
 http://npb.pl/kursy/xml
 
