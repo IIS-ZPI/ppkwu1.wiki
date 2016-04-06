@@ -1,6 +1,7 @@
 Wymagania projektowe
 
 1.1 Widok statystyk (opcja 1)
+
 formularz:
 * data początkowa, data końcowa z dokładknścią do jednego dnia
 * wybór waluty (lista). Mozna wybrać od 1-5 walut
